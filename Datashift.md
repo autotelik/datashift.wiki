@@ -17,8 +17,8 @@ The association name separated from the key field to perform the find on.
 `<Association>:<lookup key>`
 
 For our example the column heading, and a sample row would be
-> Categories:reference
 
+> Categories:reference<BR>
 > category_001
  
 ### 2) Embedded row format :
@@ -29,8 +29,9 @@ The association name separated from the key field to perform the find on in ever
 The column heading contains only the name of the association. This offers the opportunity to specify a different
 
 > Categories<BR>
-> reference:category_001,category_002
-> reference:category_003
+> reference:category_001,category_002<BR>
+> reference:category_003<BR>
+
 
 
 
