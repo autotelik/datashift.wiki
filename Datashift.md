@@ -10,16 +10,19 @@ To illustrate we’ll use a main model called Project which can be linked to man
 
 The Categories table has already been populated and the key column to find a category is called ‘reference’
 
+For has_many associations multiple relationships can be speciifed simply via a comma seprated list.
+
 ### 1) Embedded column heading format :
 
 The association name separated from the key field to perform the find on.
 
 `<Association>:<lookup key>`
 
-For our example the column heading, and a sample row would be
+For our example the column heading, and sample rows would be
 
-> Categories:reference<BR>
-> category_001
+> Name  |Categories:reference<BR>
+> proj1 |category_001<BR>
+> proj2 | category_001, category_002
  
 ### 2) Embedded row format :
 
