@@ -18,6 +18,7 @@ The association name separated from the key field to perform the find on.
 
 For our example the column heading, and a sample row would be
 > Categories:reference
+
 > category_001
  
 ### 2) Embedded row format :
@@ -28,7 +29,9 @@ The association name separated from the key field to perform the find on in ever
 The column heading contains only the name of the association. This offers the opportunity to specify a different
 
 > Categories
+
 > reference:category_001,category_002
+
 > reference:category_003
 
 
