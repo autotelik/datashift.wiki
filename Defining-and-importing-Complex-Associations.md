@@ -40,16 +40,19 @@ The same data set can also be defined using multiple columns
 > proj2 , category_001,          category_002,         category_003
 
 ### 2) Embedded row format :
+The column heading simply contains only the name of the association.
 
-The association name separated from the key field to perform the find on in every row.
+Each row contains the association's lookup key field, and a '|' separated list of values to perform the find on.
 
-`<Association>:<key>`
-The column heading contains only the name of the association. This offers the opportunity to specify a different
+`<lookup key>:<lookup value(s)>`
 
 > Categories<BR>
-> reference:category_001,category_002<BR>
+> reference:category_001|category_002<BR>
 > reference:category_003<BR>
 
+This offers the opportunity to specify different lookup key fields if required, for example on a Product, may wish to lookup some by name, others by SKU ...
 
-
-
+> Products<BR>
+> sku:abc001<BR>
+> name:efg<BR>
+> sku:xyz099<BR>
