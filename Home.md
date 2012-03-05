@@ -8,4 +8,6 @@ Spreadsheets are ubiquitous, many companies provide product data in this format,
 
 Datashift is most useful when you have business logic you wish to fire during an upload, or wish to create relationships between items in different tables. In terms of speed and efficiency it won't compete with traditional sql type database uploads but it will run each row through the validations and business logic implemented in your active record models.
 
-It also provides facilities to export data to .xls ore csv files, and also to generate only template files, without any data, which can be given to clients or customers to fill in, ready to be reimported.
+It also provides facilities to export data to .xls or csv files, and also to generate header only template files, without any data.
+
+This are useful as the basis for mapping and migrating data from another system, or for giving to clients or customers to fill in, ready to be reimported.
