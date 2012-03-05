@@ -12,4 +12,8 @@ It also provides facilities to export data to .xls or csv files, and also to gen
 
 This are useful as the basis for mapping and migrating data from another system, or for giving to clients or customers to fill in, ready to be reimported.
 
-[[Defining and importing Complex Associations]]
+## [[Import facilities]]
+
+## [[Defining and importing Complex Associations]]
+
+## [[Export facilities]]
