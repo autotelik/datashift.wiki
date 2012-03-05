@@ -16,11 +16,11 @@ The association name separated from the key field to perform the find on.
 
 `<Association>:<lookup key>`
 
-For our example the column heading, and sample rows would be
+For our example the column headings, and sample rows would be
 
-> Name  |Categories:reference<BR>
-> proj1 |category_001<BR>
-> proj2 | category_001, category_002
+> Name  ! Categories:reference<BR>
+> proj1 ! category_001<BR>
+> proj2 ! category_001|category_002|category_003
  
 ### 2) Embedded row format :
 
