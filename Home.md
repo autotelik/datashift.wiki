@@ -11,3 +11,5 @@ Datashift is most useful when you have business logic you wish to fire during an
 It also provides facilities to export data to .xls or csv files, and also to generate header only template files, without any data.
 
 This are useful as the basis for mapping and migrating data from another system, or for giving to clients or customers to fill in, ready to be reimported.
+
+[[Defining and importing Complex Associations]]
