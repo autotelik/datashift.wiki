@@ -7,5 +7,6 @@ Examples of creating Templates
 
 `
 bundle exec thor datashift:generate:excel --model Spree::User --result spree_user_template.xls
+
 bundle exec thor datashift:generate:excel --model Spree::Product --result spree_product_template.xls
 `
