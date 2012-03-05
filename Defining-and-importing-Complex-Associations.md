@@ -16,7 +16,7 @@ To illustrate we’ll use a main model called Project which can be linked to man
 
 The Categories table has already been populated and the key column to find a category is called ‘reference’
 
-For has_many associations multiple relationships can be specified simply via a comma separated list.
+For has_many associations multiple relationships can be specified simply via a | separated list.
 
 ### 1) Embedded column heading format :
 
