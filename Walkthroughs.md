@@ -9,5 +9,5 @@ A Spree product has a number of associations, such as Properties, Taxons and Var
 
 First we generate a template for Spree::Property, so we know what fields Spree expects.
 
-``thor datashift:generate:excel --model Spree::Property --result  db/datashift/templates/property.xls
+`thor datashift:generate:excel --model Spree::Property --result  db/datashift/templates/property.xls'
 
