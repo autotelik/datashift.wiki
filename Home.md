@@ -20,8 +20,10 @@ These can be very useful as the basis for planning the migration of data from an
 
 See the walkthroughs for an example of taking a suppliers product spreadsheet and preparing an import to the Spree e-commerce system from it.
 
+**Stand Alone Excel Wrapper**
+
 Many Excel export tools for Ruby simply generate Excel XML to create a file, but datashift includes a powerful JExcel class which can be used standalone for creating and working with .xls files in JRuby. It provides a high level wrapper around Apache POI, which means it can do much more than simply export rows of data. 
-It can work with multiple sheets, can transform data back and forth in correct format, work with comments, resize and so on.
+It can work with multiple sheets, can transform data back and forth in correct format, for example mapping active record sql_types to HSSFCell::CELL_TYPEs, work with comments, resize and so on.
 
 ## [[Import facilities]]
 
