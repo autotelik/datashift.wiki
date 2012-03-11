@@ -39,17 +39,17 @@ When it's assigned to a Product, we can assign a product specific value, so for 
 Form the Suppliers spreadsheet we can extract a number of Properties for our Products, defining a unique name and what text we want our customers to see, for example,
 
 ```ruby
-name	presentation
-supplier_order_code	Order Code
-cat_ref	Catalogue Ref.
-wattage	Wattage
-cap	CAP
-avg_rated_life_hours	AVERAGE RATED LIFE (hours)
-dimension_cm	DIMENSION  (CM)
-dimension_mm	DIMENSION  (MM)
-pack_size	PACK/BOX QTY
-idc	IDC
-catalogue_page	Catalogue Page
+> name	                presentation
+> supplier_order_code	Order Code
+> cat_ref	        Catalogue Ref.
+> wattage	        Wattage
+> cap	                CAP
+> avg_rated_life_hours	AVERAGE RATED LIFE (hours)
+> dimension_cm	        DIMENSION  (CM)
+> dimension_mm	        DIMENSION  (MM)
+> pack_size	        PACK/BOX QTY
+> idc	                IDC
+> catalogue_page	Catalogue Page
 ```
 
 We upload this to our Spree development database :
