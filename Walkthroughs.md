@@ -25,11 +25,11 @@ If we open up the result in Excel/Open Office we can see that a Spree property c
 Now we know that each Property requires a name, and allows us to specify a snippet of text or even an image to be presented to visitors, when they view a Product assigned that property. For the import we wont need to specify id, created_at or updated_at so we can delete those columns.
 
 Form the Suppliers spreadsheet we can extract a number of Properties for our Products, defining a unique name and what text we want our customers to see, for example,
-<code>
+```ruby
 wattage,Wattage
 average_rated_life, 'Average Rated Life'
 dimension_mm, 'Dimension (MM)' etc
-</code>
+```
 
 
 
