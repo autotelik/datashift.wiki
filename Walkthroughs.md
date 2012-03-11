@@ -22,7 +22,7 @@ bundle exec thor datashift:generate:excel --model Spree::Product --result  db/da
 The first association we'll deal with are Properties, looking at the full template we can see 2 related fields, product_properties and properties. We can generate a template for both, so we can have a look at what fields Spree expects.
 
 `thor datashift:generate:excel --model Spree::Property --result  db/datashift/templates/property.xls`
-```thor datashift:generate:excel --model Spree::ProductProperty --result  db/datashift/templates/product_property.xls```
+`thor datashift:generate:excel --model Spree::ProductProperty --result  db/datashift/templates/product_property.xls`
 
 If we open up property.xls in Excel/Open Office we can see that a Spree property contains these fields
 
