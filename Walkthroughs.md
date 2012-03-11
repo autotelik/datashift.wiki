@@ -57,6 +57,13 @@ We upload this to our Spree development database :
 ```ruby
 bundle exec rake datashift:import:excel model=Spree::Property input=db/datashift/templates/property.xls
 ```
+
+Datashift writes to the active record logger, so we can check the development.log and see that 10 rwos were added, which we can confirm by visiting
+ 
+`http://localhost:3000/admin/properties`
+
+Now our properties are in we can edit our suppliers Product spreadsheet, changing the headings to enable datashift to add the right property to the product_properties for each Product.
+
 Product Property syntax
 name:value
 
