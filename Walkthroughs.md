@@ -5,9 +5,16 @@ a Rails project
 
 We will now walk through a real example where we import a suppliers product list into Spree.
 
-A Spree product has a number of associations, such as Properties, Taxons and Variants. To fully describe a product, we  will need to capture these during the Import. In our case lighting products, which have a number of common properties such as Wattage, etc.
+A Spree product has a number of associations, such as Properties, Taxons and Variants. To fully describe a product, we  will need to capture these during the Import, which for this walkthrough will be a single manufacturer's Lighting products. These will need to be assigned to Taxons, such as Internal Lighting, External Lighting, and be assigned to one or more of a set of common Properties such as Wattage, etc.
 
-First I generate a template for Spree::Property, so I know what fields Spree expects, I'm gonna store my templates and seed import spreadsheets under db/datashift but the location not important.
+First we generate a full template, with all associations, for Spree::Product, so we know what fields Spree expects, we're gonna store the templates and seed import spreadsheets under db/datashift but the location not important.
+
+`bundle exec thor help datashift:generate:excel`
+`bundle exec thor datashift:generate:excel --model Spree::Property --result  db/datashift/templates/product.xls -a`
+
+For older versions of Spree, before 1.0.0, remove namespacing so --model Product
+
+First we generate a template for Spree::Property, so we know what fields Spree expects, we're gonna store the templates and seed import spreadsheets under db/datashift but the location not important.
 
 `thor datashift:generate:excel --model Spree::Property --result  db/datashift/templates/property.xls`
 
@@ -15,7 +22,15 @@ If we open up the result in Excel/Open Office we can see that a Spree property c
 
 `id	name	presentation	created_at	updated_at`
 
-For the import we wont need to specify id, created_at or updated_at so we can delete those columns.
+Now we know that each Property requires a name, and allows us to specify a snippet of text or even an image to be presented to visitors, when they view a Product assigned that property. For the import we wont need to specify id, created_at or updated_at so we can delete those columns.
+
+Form the Suppliers spreadsheet we can extract a number of Properties for our Products, defining a unique name and what text we want our customers to see, for example,
+<code>
+wattage,Wattage
+average_rated_life, 'Average Rated Life'
+dimension_mm, 'Dimension (MM)' etc
+</code>
+
 
 
 
