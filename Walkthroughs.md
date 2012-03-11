@@ -19,22 +19,27 @@ We'll also generate a sample of just the Product fields so we can get a feel for
 ```ruby 
 bundle exec thor datashift:generate:excel --model Spree::Product --result  db/datashift/templates/product_raw.xls
 ```
-The first association we'll deal with are Properties, looking at the full template we can see 2 related fields, product_properties and properties. We can generate a template for Spree::Property, so we know what fields Spree expects.
+The first association we'll deal with are Properties, looking at the full template we can see 2 related fields, product_properties and properties. We can generate a template for both, so we can have a look at what fields Spree expects.
 
 `thor datashift:generate:excel --model Spree::Property --result  db/datashift/templates/property.xls`
+```thor datashift:generate:excel --model Spree::ProductProperty --result  db/datashift/templates/product_property.xls```
 
-If we open up the result in Excel/Open Office we can see that a Spree property contains these fields
+If we open up property.xls in Excel/Open Office we can see that a Spree property contains these fields
+
+`id	name	presentation	created_at	updated_at`
+
+And a Spree product_property can contain these fields
 
 `id	name	presentation	created_at	updated_at`
 
 Now we know that each Property requires a name, and allows us to specify a snippet of text or even an image to be presented to visitors, when they view a Product assigned that property. For the import we wont need to specify id, created_at or updated_at so we can delete those columns.
 
 Form the Suppliers spreadsheet we can extract a number of Properties for our Products, defining a unique name and what text we want our customers to see, for example,
+
 ```ruby
 wattage,'Wattage'
 average_rated_life, 'Average Rated Life'
 dimension_mm, 'Dimension (MM)' 
-etc
 ```
 
 
