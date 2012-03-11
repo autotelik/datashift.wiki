@@ -5,7 +5,7 @@ a Rails project
 
 We will now walk through a real example where we import a suppliers product list into Spree.
 
-A Spree product has a number of associations, such as Properties, Taxons and Variants. To fully describe a product, we  will need to capture these during the Import, which for this walkthrough will be a single manufacturer's Lighting products. These will need to be assigned to Taxons, such as Internal Lighting, External Lighting, and be assigned to one or more of a set of common Properties such as Wattage, etc.
+A Spree product has a number of associations, such as Properties, Taxons and Variants. To fully describe a product, we  will need to capture these during the Import, which for this walk through will be a single manufacturer's Lighting products. These will need to be assigned to Taxons, such as Internal Lighting, External Lighting, and be assigned to one or more of a set of common Properties such as Wattage, etc.
 
 First we'll generate a full template, with all associations, for Spree::Product, so we know exactly what data we can set during the upload, we'll store the templates and seed import spreadsheets under db/datashift but the location not important.
 
@@ -14,13 +14,12 @@ First we'll generate a full template, with all associations, for Spree::Product,
 
 For older versions of Spree, before 1.0.0, remove namespacing so --model Product
 
-We'll also generate a sample of just the Product fields so we can a feel for the minimum informtation required to get a Product into Spree
+We'll also generate a sample of just the Product fields so we can get a feel for the minimum information required to get a Product into Spree
 
 ```ruby 
 bundle exec thor datashift:generate:excel --model Spree::Product --result  db/datashift/templates/product_raw.xls
 ```
-
-The first association we'll deal with are Properties. We can generate a template for Spree::Property, so we know what fields Spree expects, we're gonna store the templates and seed import spreadsheets under db/datashift but the location not important.
+The first association we'll deal with are Properties, looking at the full template we can see 2 related fields, product_properties and properties. We can generate a template for Spree::Property, so we know what fields Spree expects.
 
 `thor datashift:generate:excel --model Spree::Property --result  db/datashift/templates/property.xls`
 
@@ -32,9 +31,10 @@ Now we know that each Property requires a name, and allows us to specify a snipp
 
 Form the Suppliers spreadsheet we can extract a number of Properties for our Products, defining a unique name and what text we want our customers to see, for example,
 ```ruby
-wattage,Wattage
+wattage,'Wattage'
 average_rated_life, 'Average Rated Life'
-dimension_mm, 'Dimension (MM)' etc
+dimension_mm, 'Dimension (MM)' 
+etc
 ```
 
 
