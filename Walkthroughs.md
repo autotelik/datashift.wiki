@@ -30,9 +30,11 @@ If we open up property.xls in Excel/Open Office we can see that a Spree property
 
 And a Spree product_property can contain these fields
 
-`id	name	presentation	created_at	updated_at`
+`id	value	product_id	property_id	created_at	updated_at`
 
-Now we know that each Property requires a name, and allows us to specify a snippet of text or even an image to be presented to visitors, when they view a Product assigned that property. For the import we wont need to specify id, created_at or updated_at so we can delete those columns.
+Now we know that each Property requires a name, and allows us to specify a snippet of text or even an image to be presented to visitors, when they view a Product assigned that property. For the import we won't need to specify id, created_at or updated_at so we can delete those columns.
+
+When it's assigned to a Product, we can assign a product specific value, so for example we can assign an actual value per Product for wattage.
 
 Form the Suppliers spreadsheet we can extract a number of Properties for our Products, defining a unique name and what text we want our customers to see, for example,
 
