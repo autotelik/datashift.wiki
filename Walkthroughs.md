@@ -7,14 +7,18 @@ We will now walk through a real example where we import a suppliers product list
 
 A Spree product has a number of associations, such as Properties, Taxons and Variants. To fully describe a product, we  will need to capture these during the Import, which for this walkthrough will be a single manufacturer's Lighting products. These will need to be assigned to Taxons, such as Internal Lighting, External Lighting, and be assigned to one or more of a set of common Properties such as Wattage, etc.
 
-First we generate a full template, with all associations, for Spree::Product, so we know what fields Spree expects, we're gonna store the templates and seed import spreadsheets under db/datashift but the location not important.
+First we'll generate a full template, with all associations, for Spree::Product, so we know exactly what data we can set during the upload, we'll store the templates and seed import spreadsheets under db/datashift but the location not important.
 
 `bundle exec thor help datashift:generate:excel`
-`bundle exec thor datashift:generate:excel --model Spree::Property --result  db/datashift/templates/product.xls -a`
+`bundle exec thor datashift:generate:excel --model Spree::Product --result  db/datashift/templates/product.xls --assoc`
 
 For older versions of Spree, before 1.0.0, remove namespacing so --model Product
 
-First we generate a template for Spree::Property, so we know what fields Spree expects, we're gonna store the templates and seed import spreadsheets under db/datashift but the location not important.
+We'll also generate a sample of just the Product fields so we can a feel for the minimum informtation required to get a Product into Spree
+
+```ruby bundle exec thor datashift:generate:excel --model Spree::Product --result  db/datashift/templates/product_raw.xls```
+
+The first association we'll deal with are Properties. We can generate a template for Spree::Property, so we know what fields Spree expects, we're gonna store the templates and seed import spreadsheets under db/datashift but the location not important.
 
 `thor datashift:generate:excel --model Spree::Property --result  db/datashift/templates/property.xls`
 
