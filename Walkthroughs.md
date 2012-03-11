@@ -16,7 +16,9 @@ For older versions of Spree, before 1.0.0, remove namespacing so --model Product
 
 We'll also generate a sample of just the Product fields so we can a feel for the minimum informtation required to get a Product into Spree
 
-```ruby bundle exec thor datashift:generate:excel --model Spree::Product --result  db/datashift/templates/product_raw.xls```
+```ruby 
+bundle exec thor datashift:generate:excel --model Spree::Product --result  db/datashift/templates/product_raw.xls
+```
 
 The first association we'll deal with are Properties. We can generate a template for Spree::Property, so we know what fields Spree expects, we're gonna store the templates and seed import spreadsheets under db/datashift but the location not important.
 
