@@ -43,6 +43,11 @@ wattage,Wattage
 average_rated_life, 'Average Rated Life'
 dimension_mm, 'Dimension (MM)' 
 ```
+Prtoduct Property syntax
+name:value
+
+wattage:8W
+
 
 
 
