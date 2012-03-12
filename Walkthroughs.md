@@ -64,10 +64,16 @@ Datashift writes to the active record logger, so we can check the development.lo
 
 Now our properties are in we can edit our suppliers Product spreadsheet, changing the headings to enable datashift to add the right property to the product_properties for each Product.
 
-Product Property syntax
-name:value
+The datashift Spree product loader has a specific over ride for product_properties that enable us to choose property and set the product speciifc value all in one go (within single cell) using the syntax
 
-wattage:8W
+`property name:value`
+
+So for example to assign the wattage property to a product with a value of '8W' specify
+`wattage:8W`
+
+Now we can load our whole set of Products
+
+```bundle exec thor datashift:spree:products -i db/datashift/MegamanFozz20111115_load.xls```
 
 
 
