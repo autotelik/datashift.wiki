@@ -14,6 +14,10 @@ bc[ruby].. jruby -S bundle install --gemfile spec/Gemfile --system
 jruby -S rspec -c spec
 
 p. A datashift log will be written within spec/logs and hooks into the standard acrtivew record logger
+bc. more spec/logs/datashift_spec.log
 
-'more spec/logs/datashift_spec.log'
+The database are created in sqlite3 and are stored in spec/fixtures
+
+To clear out old versions and retrigger the migrations 
+bc. rm spec/fixtures/*.sqlite
 
