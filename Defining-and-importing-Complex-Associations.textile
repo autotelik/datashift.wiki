@@ -78,15 +78,12 @@ The column heading simply contains only the name of the association.
 
 Each row contains the association's lookup key field, and a '|' separated list of values to perform the find on.
 
-bc..
-<lookup key>:<lookup value(s)>
-
-> Categories<BR>
-> reference:category_001|category_002<BR>
-> reference:category_003<BR>
+bc..<lookup key>:<lookup value(s)>
+Categories<BR>
+reference:category_001|category_002<BR>
+reference:category_003<BR>
 
 p. This offers the opportunity to specify different lookup key fields if required, for example on a Product, may wish to lookup some by name, others by SKU ...
-
 
 bc.. Products
 sku:abc001
