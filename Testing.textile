@@ -10,11 +10,10 @@ You can also specify the versions to test in spec/Gemfile.
 
 To test :
 
-bc.. jruby -S bundle install --gemfile spec/Gemfile --system
+bc[ruby].. jruby -S bundle install --gemfile spec/Gemfile --system
 jruby -S rspec -c spec
 
-
-p A datashift log will be written within spec/logs and hooks into the standard acrtivew record logger
+p. A datashift log will be written within spec/logs and hooks into the standard acrtivew record logger
 
 'more spec/logs/datashift_spec.log'
 
