@@ -1,4 +1,11 @@
-Importing Complex Associations
+## Complex Associations
+
+Summary :
+Mutliple associtions in a single column, seperated by '|'  ... supported Syntax :
+    FindFieldName:value | FindFieldName:value | etc
+
+Example : Column defined on User, lookup via User.find_by_title  or find_by_address => 
+    title:Jeff|address:32 Happy Lane|title:Colin
 
 ## Associations
 
