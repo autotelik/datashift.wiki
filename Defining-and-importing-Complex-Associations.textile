@@ -1,6 +1,6 @@
-h1. Complex Associations
+h2. Complex Associations
 
-Summary :
+*Summary :*
 Mutliple associtions in a single column, seperated by '|'  ... supported Syntax :
 @FindFieldName:value | FindFieldName:value | etc@
 
