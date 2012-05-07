@@ -1,4 +1,4 @@
-## Complex Associations
+h1. Complex Associations
 
 Summary :
 Mutliple associtions in a single column, seperated by '|'  ... supported Syntax :
