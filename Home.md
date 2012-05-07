@@ -2,9 +2,7 @@ Welcome to the datashift wiki
 
 Datashift is an import/export tool for Rails projects, or any Ruby project that utilises ActiveRecord as it's ORM.
 
-It started life as a simple Product loader for Spree, from Excel, when it become clear that the concept could easily be generalised to cover any ActiveRecord model.
-
-It now provides extensive support for importing and exporting to .xls files, not only a single ActiveRecord model, but all it's associated models as well.
+It provides extensive support for importing and exporting to .xls and CSV files, not only a single ActiveRecord model, but all it's associated data as well.
 
 Spreadsheets are ubiquitous, many companies provide product data in this format, they are familiar to non technical users and can be a better way to view and manage complex data sets than traditional seed files or YAML.
 
@@ -20,17 +18,14 @@ These can be very useful as the basis for planning the migration of data from an
 
 See the walkthroughs for an example of taking a suppliers product spreadsheet and preparing an import to the Spree e-commerce system from it.
 
-**Stand Alone Excel Wrapper**
-
-Many Excel export tools for Ruby simply generate Excel XML to create a file, but datashift includes a powerful JExcel class which can be used standalone for creating and working with .xls files in JRuby. It provides a high level wrapper around Apache POI, which means it can do much more than simply export rows of data. 
-It can work with multiple sheets, can transform data back and forth in correct format, for example mapping active record sql_types to HSSFCell::CELL_TYPEs, work with comments, resize and so on.
-
 ## [[Spree facilities]]
 
 ## [[Import facilities]]
 
-## [[Defining and importing Complex Associations]]
-
 ## [[Export facilities]]
+
+## [[Excel facilities]] - Many Excel export tools for Ruby simply generate Excel XML to create a file, but datashift includes a powerful JExcel class which can be used standalone for creating and working with .xls files in JRuby.
+
+## [[Defining and importing Complex Associations]]
 
 ## [[Walkthroughs]]
