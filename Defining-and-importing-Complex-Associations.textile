@@ -2,10 +2,10 @@
 
 Summary :
 Mutliple associtions in a single column, seperated by '|'  ... supported Syntax :
-    bc..FindFieldName:value | FindFieldName:value | etc
+bc.. FindFieldName:value | FindFieldName:value | etc
 
 p. Example : Column defined on User, lookup via User.find_by_title  or find_by_address => 
-    bc..title:Jeff|address:32 Happy Lane|title:Colin
+bc.. title:Jeff|address:32 Happy Lane|title:Colin
 
 ## Associations
 
