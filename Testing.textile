@@ -16,8 +16,9 @@ You can also specify the versions of active record and Spree, that the specs wil
 
 To test :
 
-bc[ruby].. jruby -S bundle install --gemfile spec/Gemfile --system
-jruby -S rspec -c spec
+bc[ruby].. cd spec
+jruby -S bundle install --system
+jruby -S bundle exec rspec -c .
 
 p. A datashift log will be written within spec/logs and hooks into the standard acrtivew record logger
 
