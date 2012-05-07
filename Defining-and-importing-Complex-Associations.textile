@@ -58,9 +58,8 @@ bc. <Association>:<lookup key>
 
 For our example the column headings, and sample rows would be
 
-bc..
-> Name  , Categories:reference<BR>
-> proj1 , category_001<BR>
+bc..> Name  , Categories:reference
+> proj1 , category_001
 > proj2 , category_001|category_002|category_003
 
 p. Things to note are '|' is used to separate lookup values so proj2 will be created with 3 Categories
@@ -68,8 +67,8 @@ proj1 with  a single Category.
 
 The same data set can also be defined using multiple columns
 
-bc.. Name  , Categories:reference, Categories:reference, Categories:reference<BR>
-> proj1 , category_001<BR>
+bc.. Name  , Categories:reference, Categories:reference, Categories:reference
+> proj1 , category_001
 > proj2 , category_001,          category_002,         category_003
 
 h2. Embedded row format :
@@ -78,9 +77,9 @@ The column heading simply contains only the name of the association.
 Each row contains the association's lookup key field, and a '|' separated list of values to perform the find on.
 
 bc.. <lookup key>:<lookup value(s)>
-Categories<BR>
-reference:category_001|category_002<BR>
-reference:category_003<BR>
+Categories
+reference:category_001|category_002
+reference:category_003
 
 p. This offers the opportunity to specify different lookup key fields if required, for example on a Product, may wish to lookup some by name, others by SKU ...
 
