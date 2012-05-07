@@ -19,6 +19,31 @@ The syntax uses a set of delimiters to define association name, association look
 
 The delimiters used can be set through configuration options. 
 
+   # Support multiple associations being added to a base object to be specified in a single column.
+    # 
+    # Entry represents the association to find via supplied name, value to use in the lookup.
+    # Can contain multiple lookup name/value pairs, separated by multi_assoc_delim ( | )
+    # 
+    # Default syntax :
+    #
+    #   Name1:value1, value2|Name2:value1, value2, value3|Name3:value1, value2
+    #
+    # E.G.
+    #   Association Properties, has a column named Size, and another called Colour,
+    #   and this combination could be used to lookup multiple associations to add to the main model Jumper
+    #
+    #       Size:small            # => generates find_by_size( 'small' )
+    #       Size:large            # => generates find_by_size( 'large' )
+    #       Colour:red,green,blue # => generates find_all_by_colour( ['red','green','blue'] )
+    #
+    #       Size:large|Size:medium|Size:large
+    #         => Find 3 different associations, perform lookup via column called Size
+    #         => Jumper.properties << [ small, medium, large ]
+    #
+## [[Options and Configuration]]
+
+## [[Options and Configuration]]
+
 To illustrate we’ll use a main model called Project which can be linked to many Categories, in active record terms, Project has_many Categories.
 
 The Categories table has already been populated and the key column to find a category is called ‘reference’
@@ -29,36 +54,40 @@ For has_many associations multiple relationships can be specified simply via a |
 
 The association name separated from the key field to perform the find on.
 
-`<Association>:<lookup key>`
+bc. <Association>:<lookup key>
 
 For our example the column headings, and sample rows would be
 
+bc..
 > Name  , Categories:reference<BR>
 > proj1 , category_001<BR>
 > proj2 , category_001|category_002|category_003
 
-Things to note are '|' is used to separate lookup values so proj2 will be created with 3 Categories
+p. Things to note are '|' is used to separate lookup values so proj2 will be created with 3 Categories
 proj1 with  a single Category.
 
 The same data set can also be defined using multiple columns
 
+bc..
 > Name  , Categories:reference, Categories:reference, Categories:reference<BR>
 > proj1 , category_001<BR>
 > proj2 , category_001,          category_002,         category_003
 
-### 2) Embedded row format :
+h2. Embedded row format :
 The column heading simply contains only the name of the association.
 
 Each row contains the association's lookup key field, and a '|' separated list of values to perform the find on.
 
-`<lookup key>:<lookup value(s)>`
+bc..
+<lookup key>:<lookup value(s)>
 
 > Categories<BR>
 > reference:category_001|category_002<BR>
 > reference:category_003<BR>
 
-This offers the opportunity to specify different lookup key fields if required, for example on a Product, may wish to lookup some by name, others by SKU ...
+p. This offers the opportunity to specify different lookup key fields if required, for example on a Product, may wish to lookup some by name, others by SKU ...
 
+bc..
 > Products<BR>
 > sku:abc001<BR>
 > name:efg<BR>
