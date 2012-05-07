@@ -1,4 +1,4 @@
-[spec/fixtures](https://github.com/autotelik/datashift/tree/master/spec/fixtures)Welcome to the datashift wiki
+Welcome to the datashift wiki
 
 Datashift is an import/export tool for Rails projects, or any Ruby project that utilises ActiveRecord as it's ORM.
 
@@ -22,7 +22,10 @@ See the walkthroughs for an example of taking a suppliers product spreadsheet an
 
 ## [[Export facilities]]
 
+## [[Options and Configuration]]
+
 ## [[Excel facilities]] 
+
 `Many Excel export tools for Ruby simply generate Excel XML to create a file, 
 but datashift includes a powerful JExcel class which can be used standalone
  for creating and working with .xls files in JRuby.`
