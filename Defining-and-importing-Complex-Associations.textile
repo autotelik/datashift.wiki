@@ -87,8 +87,8 @@ bc..
 
 p. This offers the opportunity to specify different lookup key fields if required, for example on a Product, may wish to lookup some by name, others by SKU ...
 
-bc..
-Products
+
+bc.. Products
 sku:abc001
 name:efg
 sku:xyz099
