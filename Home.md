@@ -26,9 +26,11 @@ See the walkthroughs for an example of taking a suppliers product spreadsheet an
 
 ## [[Excel facilities]] 
 
-`Many Excel export tools for Ruby simply generate Excel XML to create a file, 
+`
+Many Excel export tools for Ruby simply generate Excel XML to create a file, 
 but datashift includes a powerful JExcel class which can be used standalone
- for creating and working with .xls files in JRuby.`
+ for creating and working with .xls files in JRuby.
+`
 
 ## [[Defining and importing Complex Associations]]
 
