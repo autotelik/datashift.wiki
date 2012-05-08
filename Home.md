@@ -1,5 +1,5 @@
 Welcome to the datashift wiki
-
+[[__Sidebar.ext]]
 Datashift is an import/export tool for Rails projects, or any Ruby project that utilises ActiveRecord as it's ORM.
 
 It provides extensive support for importing and exporting to .xls and CSV files, not only a single ActiveRecord model, but all it's associated data as well.
