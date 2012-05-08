@@ -1,9 +1,8 @@
-
 Task provided to clear out the example Products and associated data, from bootstrap or spree_sample:load
 
     bundle exec thor datashift:spreeboot:cleanup
 
-### datashift:spree:images
+### datashift:spree:products
 
     Usage:
       thor datashift:spree:products -i, --input=INPUT
