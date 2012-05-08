@@ -1,4 +1,3 @@
-## Command line Product import
 
 Task provided to clear out the example Products and associated data, from bootstrap or spree_sample:load
 
