@@ -20,9 +20,13 @@ bc[ruby].. cd spec
 jruby -S bundle install --system
 jruby -S bundle exec rspec -c .
 
-p. A datashift log will be written within spec/logs and hooks into the standard acrtivew record logger
+p. A datashift log will be written within spec/logs, which hooks into the standard active record logger
 
-bc. more spec/logs/datashift_spec.log
+/log/datashift.log
+spec/logs/datashift_spec.log
+
+
+ReadPath
 
 The database are created in sqlite3 and are stored in spec/fixtures. When switching versions, of say Spree,
  you will probably want to and to clear out old versions and retrigger the migrations 
