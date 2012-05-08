@@ -1,6 +1,7 @@
 Welcome to the datashift wiki
 
-Datashift is an import/export tool for Rails projects, or any Ruby project that utilises ActiveRecord as it's ORM.
+|_. a|_. table||
+|_. Datashift is an import/export tool for Rails projects, or any Ruby project that utilises ActiveRecord as it's ORM.
 
 It provides extensive support for importing and exporting to .xls and CSV files, not only a single ActiveRecord model, but all it's associated data as well.
 
@@ -14,9 +15,7 @@ It can be used to export data to .xls or csv files, and also to generate header 
 
 These can be very useful as the basis for planning the migration of data from another system, or format, or for giving to clients or customers to fill in, ready to be re-imported.
 
-See the walk-throughs for an example of taking a suppliers product spreadsheet and preparing an import to the Spree e-commerce system from it.
-
-## [[Spree facilities]]
+See the walk-throughs for an example of taking a suppliers product spreadsheet and preparing an import to the Spree e-commerce system from it. |_. ## [[Spree facilities]]
 
 ## [[Import facilities]]
 
@@ -36,4 +35,6 @@ but datashift includes a powerful JExcel class which can be used standalone
 
 ## [[Testing]]
 
-## [[Walkthroughs]]
+## [[Walkthroughs]] |
+|a|table|
+
