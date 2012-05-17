@@ -13,6 +13,7 @@ Datashift aims to be backwards compatible so the same gem has been tested and us
 Prior to the specs being run, suitable database connections will be created for ActiveRecord, and test models loaded.
 
 h2. Spec Gemfile
+
 You can specify the versions of active record and Spree, that the specs will be run against in spec/Gemfile.
 
 To test :
