@@ -27,7 +27,7 @@ p. A datashift log will be written within spec/logs, which hooks into the standa
 /log/datashift.log
 spec/logs/datashift_spec.log
 
-h2 Changing Versions 
+h3. Changing Versions 
 
 p. A sandbox will be generated in datashift/sandbox if no such directory exists. When changing versions you may want to delete this whole directory. Next time you run spree specs it will be auto genrated using latest Rails/Spree versions
 
