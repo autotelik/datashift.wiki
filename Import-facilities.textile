@@ -1,0 +1,22 @@
+
+h3. Import command line tasks
+
+```ruby 
+   bundle exec thor datashift:import:excel -i db/datashift/property_load.xls -m Spree::Property 
+```
+
+h3. Example Config
+
+You can configure default values for fields and also over ride values from a file for specific fields
+
+```ruby
+Project: 
+  datashift_defaults: 
+    value_as_string: "Default Project Value"
+    category: reference:category_002
+  
+  datashift_overrides: 
+    value_as_double: 99.23546
+```
+
+
