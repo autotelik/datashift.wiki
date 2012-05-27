@@ -20,19 +20,23 @@ Example of loading a file, every SKU will be prepended with ABC_
     bundle exec thor datashift:spree:products -i db/datashift/MegamanFozz20111115_load.csv -s ABC_
 
 ### datashift:spree:images
-
+```ruby
 Usage:
+  thor datashift:spree:images -i, --input=INPUT
 
-    thor datashift:spree:images -i, --input=INPUT
-
-    Options:
-
-    -i, --input=INPUT             The import file (.xls or .csv)
-    -v, [--verbose]               Verbose logging
-    -f, [--process-when-no-assoc]  Process image even if no Product found - force loading
-    -s, [--sku=SKU]                Lookup Product based on image name starting with sku
-    -p, [--sku-prefix=SKU_PREFIX]  Prefix to add to each SKU in import file
-    -d, [--dummy]                  Dummy run, do not actually save Image or Product
+Options:
+  -i, --input=INPUT                              # The import file (.xls or .csv)
+  -f, [--process-when-no-assoc]                  # Process image even if no Product found - force loading
+  -s, [--sku=SKU]                                # Lookup Product based on image name starting with sku
+  -p, [--sku-prefix=SKU_PREFIX]                  # Prefix to add to each SKU in import file
+  -d, [--dummy]                                  # Dummy run, do not actually save Image or Product
+  -v, [--verbose]                                # Verbose logging
+  -c, [--config=CONFIG]                          # Configuration file for Image Loader in YAML
+      [--split-file-name-on=SPLIT_FILE_NAME_ON]  # delimiter to progressivley split filename up looking for product name or SKU
+                                                 # Default: _
+      [--case-sensitive]                         # Use case sensitive where clause to find Product
+      [--use-like]                               # Use LIKE 'string%' instead of = 'string' in where clause to find Product
+```
 
 Example :
 
