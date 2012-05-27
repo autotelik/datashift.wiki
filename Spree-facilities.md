@@ -44,9 +44,9 @@ Example :
     bundle exec thor  datashift:spree:images -i db/datashift/Megaman/imagebank -s -p ABC_ -d
 
 
+### datashift:spree:attach_images
 
 ```ruby
-bundle exec thor help  datashift:spree:attach_images
 
 Usage:
   thor datashift:spree:attach_images -i, --input=INPUT
