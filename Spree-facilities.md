@@ -20,6 +20,8 @@ Example of loading a file, every SKU will be prepended with ABC_
 
     bundle exec thor datashift:spree:products -i db/datashift/MegamanFozz20111115_load.csv -s ABC_
 
+**NOTE **: To use .xls files requires JRuby, but CSV works with any Ruby, so if JRuby usage not for you, simply export your .xls to CSV format and use your favourite Ruby.
+
 ### datashift:spree:images
 ```ruby
 Usage:
