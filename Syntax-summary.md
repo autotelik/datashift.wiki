@@ -1,9 +1,9 @@
 Syntax Summary
 
-Separate the Association name and the database value :** ':'** 
+Separate the Association name and value (database lookup) : ** ':'** 
 
-    Size:large  (Generates => find_by_size('large) )
+    Project:long_boring  (Generates => find_by_project('long_boring') setting result on main record)
 
-Separate Associations in single Clumn:** '|'** 
+Separate Associations in single Column: ** '|'** 
 
-   Size:large|Size:medium|Size:large 
+    Project:long_boring|Project:just_boring|Project:exciting_well_paid  (Setting 3 results on main record)
