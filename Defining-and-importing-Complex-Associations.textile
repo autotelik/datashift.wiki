@@ -1,5 +1,7 @@
 h2. Complex Associations
 
+[[Syntax Summary]]
+
 *Summary :*
 Mutliple associtions in a single column, seperated by '|'  ... supported Syntax :
 @FindFieldName:value | FindFieldName:value | etc@
