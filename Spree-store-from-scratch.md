@@ -5,8 +5,9 @@ This will demonstrate how to generate templates which can then be populated with
 alias t = 'bundle exec thor'
 
 Create your Zones:
-
-```ruby t  datashift:generate:excel -a -m Spree::Zone -r db/datashift/templates/zones.xls'''
+```ruby 
+t  datashift:generate:excel -a -m Spree::Zone -r db/datashift/templates/zones.xls
+'''
 
 Add UK Counties : C
 ShippingCategory
