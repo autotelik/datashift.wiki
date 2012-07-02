@@ -1,6 +1,8 @@
 All examples assume Datshift has been installed and rake/thor commands initialised, and we are in the root directory of
 a Rails project
 
+## [[Spree Store from scratch]]
+
 ## Example - Spree Import from Suppliers data sheets
 
 We will now walk through a real example where we import a suppliers product list into Spree.
