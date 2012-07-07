@@ -26,14 +26,7 @@ Then run :
 ```ruby
 cd spec
 jruby -S bundle install
-jruby -S bundle exec rspec -c .
 ```
-** N.B You should run the specs from within the specs directory. **
-
-A datashift **log **will be written within **spec/logs**, which hooks into the standard active record logger
-
-    /log/datashift.log
-    spec/logs/datashift_spec.log
 
 ###  Changing Versions 
 
@@ -47,3 +40,17 @@ bc. rm spec/fixtures/*.sqlite
 You will probably also want to remove lock file : 
 
 bc. rm spec/Gemfile.lock
+
+#### Run the Tests
+
+** N.B You should run the specs from within the specs directory. **
+```ruby
+jruby -S bundle exec rspec -c .
+```
+
+A datashift **log **will be written within **spec/logs**, which hooks into the standard active record logger
+
+      /log/datashift.log
+      spec/logs/datashift_spec.log
+
+
