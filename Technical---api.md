@@ -1,12 +1,12 @@
 A core feature of DataShift is the MethodDictionary and MethodMapper, which provides features for collecting
-reflection information from ActiveRecord models (all different associations, including join tables with many-to-many relationships).
+reflection information from ActiveRecord models including all different associations, including join tables with many-to-many relationships).
 
-A full picture of all possible operations on a class can be created very easily, for example ona  Blog model :
+A full picture of all possible operations on a class can be created very easily, for example on a  Blog model :
 
     MethodDictionary.find_operators( Blog )
 
-This then allows Import/Export to be achieved, by mapping the file's header and column data to the found operators
-i.e. the methods to set data on model's attributes and associations.
+This then allows Import/Export to be achieved, by mapping the file's header and column data to the found operators.
+i.e. maps a column in human readbale form to a methods that sets data (attribute or association) on the model.
 
 Here we retrieve the method details for a column name from a file, "Blog Date"
 
