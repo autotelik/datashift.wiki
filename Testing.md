@@ -2,7 +2,7 @@ h1. Testing
 
 Datashift has been developed using RSpec, and these provide good examples of how to use the library and tasks.
 
-It comes with a number of helpers to simpify testing it outside of any Rails or related projects such as Spree, such as utilities to internally create a rails sandbox, migrate Spree Database, to load Spree components.
+It comes with a number of helpers to simpify testing it outside of any Rails or related projects such as Spree, such as Gemfile to specify Rails, Spree etc versions, utilities to internally create a Rails application sandbox, and a complete Spree Sandbox.
 
 Ultimately the aim was to **enable standalone testing**, so you do not need to install datashift within a host application to test it.
 
@@ -19,14 +19,15 @@ h3. Spec Gemfile
 You should first specify the versions of active record and Spree, that you want the specs will be run against :
 
 Edit 
-    spec/Gemfile.
+    ```ruby spec/Gemfile. ```
 
 Then run :
 
-bc[ruby].. cd spec
+```
+cd spec
 jruby -S bundle install
 jruby -S bundle exec rspec -c .
-
+```
 ** N.B You should run the specs from within the specs directory. **
 
 p. A datashift log will be written within spec/logs, which hooks into the standard active record logger
