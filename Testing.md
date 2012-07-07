@@ -1,4 +1,4 @@
-h1. Testing
+# Testing
 
 Datashift has been developed using RSpec, and these provide good examples of how to use the library and tasks.
 
@@ -10,11 +10,11 @@ Different Rails or Spree versions can be tested easily by simply switching versi
 
 Datashift aims to be backwards compatible so the same gem has been tested and used with Spree 0.11.2, 0.7, 1.0.0, 1.1.0 and 1.1.1
 
-h2. Prerequisites
+## Prerequisites
 
 Prior to the specs being run, suitable database connections will be created for ActiveRecord, and test models loaded.
 
-h3. Spec Gemfile
+### Spec Gemfile
 
 You should first specify the versions of active record and Spree, that you want the specs will be run against :
 
@@ -23,21 +23,21 @@ Edit
 
 Then run :
 
-```
+```ruby
 cd spec
 jruby -S bundle install
 jruby -S bundle exec rspec -c .
 ```
 ** N.B You should run the specs from within the specs directory. **
 
-p. A datashift log will be written within spec/logs, which hooks into the standard active record logger
+A datashift **log **will be written within **spec/logs**, which hooks into the standard active record logger
 
-/log/datashift.log
-spec/logs/datashift_spec.log
+    /log/datashift.log
+    spec/logs/datashift_spec.log
 
-h3. Changing Versions 
+###  Changing Versions 
 
-p. A sandbox will be generated in datashift/sandbox if no such directory exists. When changing versions you may want to delete this whole directory. Next time you run spree specs it will be auto genrated using latest Rails/Spree versions
+A sandbox will be generated in datashift/sandbox if no such directory exists. When changing versions you may want to **delete this whole directory**. Next time you run spree specs it will be auto generated using latest Rails/Spree versions
 
 The database are created in sqlite3 and are stored in spec/fixtures. When switching versions, of say Spree,
  you will probably want to and to clear out old versions and retrigger the migrations 
