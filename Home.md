@@ -12,7 +12,7 @@
 
 * [[Defining and importing Complex Associations]]
 
-* [[Testing]]
+* [[Testing]] - Running the specs, spree sandbox
 
 * [[Technical - API]] - Details on key concepts, classes and API
 
