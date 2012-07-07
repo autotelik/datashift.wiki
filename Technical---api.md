@@ -1,0 +1,42 @@
+A core feature of DataShift is the MethodDictionary and MethodMapper, which provides features for collecting
+reflection information from ActiveRecord models (all different associations, including join tables with many-to-many relationships).
+
+A full picture of all possible operations on a class can be created very easily, for example ona  Blog model :
+
+    MethodDictionary.find_operators( Blog )
+
+This then allows Import/Export to be achieved, by mapping the file's header and column data to the found operators
+i.e. the methods to set data on model's attributes and associations.
+
+Here we retrieve the method details for a column name from a file, "Blog Date"
+
+    MethodDictionary.find_method_detail( Blog, "Blog Date" )
+
+Loaders can use this method lookup functionality, to find the correct association for a column heading,
+and populate AR object with row data.
+
+This means data can be mapped to any model without any further coding. Generators are also supplied to export
+a models attributes and associations to files, thus providing template spreadsheets that any user can fill out.
+
+MethodMapper also stores column type information so the raw file data can be provided as is,
+and whenever possible, under the bonnet the data will be cast to correct DB type.
+
+Here we show how a column name from a file, "Blog Date", can be mapped to Assign a stringified date, to the blog_date column, on a new Blog object :
+
+    MethodDictionary.find_method_detail( Blog, "Blog Date" ).assign( Blog.new, "Sat Jul 23 2011" )
+
+Because it's based on reflection against the model, can build complex relationships between tables during import/export, 
+and extending data files with new columns need not require any additional Ruby coding.
+
+New columns can simply be added to the Excel/Open Office spreadsheet, or CSV file, setting the new
+attribute or association name in the header row. 
+
+The Loader attempts to handle various human read-able forms of column names.
+
+For example, given an association on the model called, product_properties, will successfully load
+from columns with headings such as 'product_properties', 'Product Properties', 'ProductProperties' 'product properties' etc
+
+For has_many associations, either multiple columns can be used,
+ or multiple values can be specified in a single column using suitable delimiters.
+
+Modular - so complex associations/mappings that require non generic lookups, can be handled by extending the loader engine.
