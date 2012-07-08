@@ -1,6 +1,6 @@
 DataShift has specific tasks and loaders for handling Spree Products and Images.
 
-It  aims to simplify mapping incoming or suppliers data to Spree Product by handling all associations on Product, and supports an [[spree embedded syntax|embedded syntax]] (delimiters) for creating multiple associations, and associations which can have optional values (on a per product basis) such as Product Properties. Multiple associations can be specified in a single column, using delimiters, or in multiple columns. The quickest way to appreciate all the possibilities is to browse the example Spreadsheets 
+It  aims to simplify mapping incoming or suppliers data to Spree Product by handling all associations on Product, and supports an [[embedded syntax|spree embedded syntax]] (delimiters) for creating multiple associations, and associations which can have optional values (on a per product basis) such as Product Properties. Multiple associations can be specified in a single column, using delimiters, or in multiple columns. The quickest way to appreciate all the possibilities is to browse the example Spreadsheets 
 
 ## Spree Suppprt
 
