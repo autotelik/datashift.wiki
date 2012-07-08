@@ -1,3 +1,17 @@
+DataShift has specific tasks and loaders for handlign Sporee Products and Images.
+
+It supports all associations on Product, and tries to simplify mapping incoming or suppliers data to Spree Product. 
+
+It provides a basic syntax (delimiters) for creating multiple associations, and handling associations which can have optional values such as Product Properties. Multiple associations can be specified in a single column, using delimiters, or in multiple columns. The quickest way to appreciate all the possibilities is to browse the example Spreadsheets 
+
+## Example Spreadsheets
+    
+A large number of example Spreadsheets with headers and comments, can be found in the spec/fixtures/spree directory -   including .xls and csv versions for simple Products or complex Products with multiple/nested Taxons, Variants, Properties etc 
+
+  Excel versions contain column headings with **Comments ** with full descriptions and instructions on supported syntax for each column. Exactly the same syntax is supported in CSV versions.
+
+###  Command Line Tasks
+
 Task provided to clear out the example Products and associated data, from bootstrap or spree_sample:load
 
     bundle exec thor datashift:spreeboot:cleanup
