@@ -1,11 +1,13 @@
-## Spree Suppprt
+## Spree Support
+The Spree specific tasks, provide shortcuts for using datashift with Spree Products, providing spree specific over rides and extra syntactic support enabling definition of nested Taxon trees, Option Types and complex Variants, Product Properties with optional display values per Product and Images.
 
 ### OptionTypes & Variants
 
-When loaded with the Spree specific tasks, spree specific over rides are supported, such as direct s
-support for OptionTypes with values
+To define a Variant first at least one 'Option Types' must be associated with the Product.
 
-Any 'Option Types' columns can contain the OptionType to associate with the Product, plus a selection of
+A Variant is then defined by creating an OptionValue for that OptionType.
+
+So for the loader, 'Option Types' columns can contain the OptionType to associate with the Product, plus a selection of
 appropriate OptionValues to go with that Type. 
 
 For example, in a single column/row we could supply 2 OptionTypes (named, size & colour), with a selection values
