@@ -40,11 +40,11 @@ When changing versions you probably need to **delete this whole directory**  spe
 The database are created in sqlite3 and are stored in spec/fixtures. When switching versions, of say Spree,
  you will probably want to and to clear out old versions and retrigger the migrations 
 
-    ```rm spec/fixtures/*.sqlite```
+    rm spec/fixtures/*.sqlite
 
 You will probably also want to remove lock file : 
 
-    ```rm spec/Gemfile.lock
+    rm spec/Gemfile.lock
 
 I have noticed some odd  behaviour the first time the sandbox etc is regenerated, alot of tests fail, so it's like not everything loads correctly during the regeneration process. 
 
