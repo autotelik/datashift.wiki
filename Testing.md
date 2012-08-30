@@ -2,7 +2,9 @@
 
 Datashift has been developed using RSpec, and these provide good examples of how to use the library and tasks.
 
-It comes with a number of helpers to simpify testing it outside of any Rails or related projects such as Spree, such as Gemfile to specify Rails, Spree etc versions, utilities to internally create a Rails application sandbox, and a complete Spree Sandbox.
+It comes with a number of helpers to simpify testing it outside of any Rails or related projects such as Spree, with utilities to internally create a Rails application sandbox, and a complete Spree Sandbox.
+
+Specs have their own Gemfile in which you can specify Rails, Spree and any other gem versions
 
 Ultimately the aim was to **enable standalone testing**, so you do not need to install datashift within a host application to test it.
 
@@ -30,16 +32,23 @@ jruby -S bundle install
 
 ###  Changing Versions 
 
-A sandbox will be generated in datashift/sandbox if no such directory exists. When changing versions you may want to **delete this whole directory**. Next time you run spree specs it will be auto generated using latest Rails/Spree versions
+A sandbox will be generated in spec/sandbox if no such directory exists. 
+
+**N.B Manual Step**
+When changing versions you probably need to **delete this whole directory**  spec/sandbox. Next time you run spree specs it will be auto generated using latest Rails/Spree versions
 
 The database are created in sqlite3 and are stored in spec/fixtures. When switching versions, of say Spree,
  you will probably want to and to clear out old versions and retrigger the migrations 
 
-bc. rm spec/fixtures/*.sqlite
+    ```rm spec/fixtures/*.sqlite```
 
 You will probably also want to remove lock file : 
 
-bc. rm spec/Gemfile.lock
+    ```rm spec/Gemfile.lock
+
+I have noticed some odd  behaviour the first time the sandbox etc is regenerated, alot of tests fail, so it's like not everything loads correctly during the regeneration process. 
+
+Invariably the next time I run the specs they pass, so a fix very low priority.
 
 #### Run the Tests
 
