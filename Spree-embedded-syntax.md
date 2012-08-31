@@ -9,7 +9,7 @@ A Variant is then defined by creating an **OptionValue** for that OptionType.
 
 So for the loader, 'Option Types' columns can contain the OptionType to associate with the Product, **plus** a selection of appropriate OptionValues to go with that Type. 
 
-#### Simple Varianats - single options
+#### Simple Variants - single options
 
 This example demonstrates how to create Variants from a single OptionType from within a  single column/row,
 using an embedded syntax. 
@@ -33,7 +33,7 @@ Remember you could get same effect, specifying all 5 in separate, multiple colum
     'Option Types'|'Option Types'|'Option Types'|'Option Types'|'Option Types'
     size:small      size:medium      size:large   colour:red       colour:white
 
-#### Multiple Option Types
+#### Complex Variants - Multiple Option Types
 
 To create a Variant with both size and colour use the delimiter **';'** to indicate a composite variant required.
 
