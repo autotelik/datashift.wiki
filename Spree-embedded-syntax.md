@@ -43,9 +43,15 @@ Some examples
 
     mime_type:jpeg;print_type:colour => One variant with 2 option types + values
 
-    mime_type:jpeg,PDF;print_type:colour => 2 variants with 2 option types + values
+    mime_type:jpeg,PDF;print_type:colour,black_white => 2 variants with 2 option types + 2 values
 
-Last one is equivalent to : mime_type:jpeg;print_type:colour | mime_type:PDF;print_type:colour
+    mime_type:jpeg,PDF;print_type:colour => 2 variants with 2 option types + still with 2 values
+
+Note how on the last one the colour values is applied to both. When there is a mismatch in the number of values for each option type, we apply the **smaller** one (colour) to all the other.
+
+Hence the last one is equivalent to :
+ 
+    mime_type:jpeg;print_type:colour | mime_type:PDF;print_type:colour
 
 For more examples and example CSV see  spec/spree_loader_spec.rb :
 
