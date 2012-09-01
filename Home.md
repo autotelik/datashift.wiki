@@ -6,7 +6,7 @@
 
 * [[Export facilities]] - Generic Rails export of models and all associations from CSV or Excel
 
-* [[Options and Configuration]]
+* [[Options and Configuration]] | [[Spree embedded syntax]]
 
 * [[Excel facilities]] 
 
@@ -34,7 +34,6 @@ It can be used to export data to .xls or csv files, and also to generate header 
 These can be very useful as the basis for planning the migration of data from another system, or format, or for giving to clients or customers to fill in, ready to be re-imported.
 
 See the walk-throughs for an example of taking a suppliers product spreadsheet and preparing an import to the Spree e-commerce system from it.
-
 
 
 
