@@ -1,5 +1,9 @@
-DataShift has specific tasks and loaders for handling Spree Products and Images.
+DataShift has specific tasks and loaders for handling Spree Products and Images. To bring in the tasks :
 
+```ruby
+    require 'datashift_spree_helper'
+    DataShift::SpreeHelper::load_commands
+```
 It  aims to simplify mapping incoming or suppliers data to Spree Product by handling all associations on Product, and supports an [[embedded syntax|spree embedded syntax]] (delimiters) for creating multiple associations, and associations which can have optional values (on a per product basis) such as Product Properties. Multiple associations can be specified in a single column, using delimiters, or in multiple columns. The quickest way to appreciate all the possibilities is to browse the example Spreadsheets 
 
 ## Example Spreadsheets
@@ -12,7 +16,7 @@ A large number of example Spreadsheets with headers and comments, can be found i
 
 Task provided to clear out the example Products and associated data, from bootstrap or spree_sample:load
 
-    bundle exec thor datashift:spreeboot:cleanup
+   bundle exec thor list  datashift:spree
 
 ### datashift:spree:products
 
@@ -31,8 +35,6 @@ Usage:
 Example of loading a file, every SKU will be prepended with ABC_
 
     bundle exec thor datashift:spree:products -i db/datashift/MegamanFozz20111115_load.csv -s ABC_
-
-*NOTE* : To use .xls files requires JRuby, but CSV works with any Ruby, so if JRuby usage not for you, simply export your .xls to CSV format and use your favourite Ruby.
 
 Use ',' as Field delimter and " as Text delimiter
 
