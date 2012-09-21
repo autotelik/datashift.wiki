@@ -1,4 +1,4 @@
-Spree facilities are now in their own gem, datashift_spree. This makes it easier to test and leaves datashift as a pure, generic library.
+Spree facilities are now in their [own gem : datashift_spree](https://github.com/autotelik/datashift_spree/wiki). This makes it easier to test and leaves datashift as a pure, generic library.
 
 DataShift has specific tasks and loaders for fully handling Spree Products and Images. To bring in the tasks :
 
@@ -10,7 +10,7 @@ It  aims to simplify mapping incoming or suppliers data to Spree Product by hand
 
 ## Example Spreadsheets
     
-A large number of example Spreadsheets with headers and comments, can be found in the spec/fixtures/spree directory -   including .xls and csv versions for simple Products or complex Products with multiple/nested Taxons, Variants, Properties etc 
+A large number of example Spreadsheets with headers and comments, can be found in the spec/fixtures directory -   including .xls and csv versions for simple Products or complex Products with multiple/nested Taxons, Variants, Properties etc 
 
   Excel versions contain column headings with **Comments ** with full descriptions and instructions on supported syntax for each column. Exactly the same syntax is supported in CSV versions.
 
