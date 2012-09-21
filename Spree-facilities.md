@@ -1,6 +1,11 @@
 Spree facilities are now in their [own gem : datashift_spree](https://github.com/autotelik/datashift_spree/wiki). This makes it easier to test and leaves datashift as a pure, generic library.
 
-DataShift has specific tasks and loaders for fully handling Spree Products and Images. To bring in the tasks :
+DataShift has specific tasks and loaders for fully handling Spree Products and Images. 
+
+Add to bundle :
+    gem 'datashift_spree'
+
+To bring in the tasks :
 
 ```ruby
     require 'datashift_spree_helper'
