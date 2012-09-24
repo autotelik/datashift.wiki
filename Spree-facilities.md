@@ -22,7 +22,7 @@ Excel versions contain column headings with **Comments ** with full descriptions
 To generate a new Product template simply use appropriate generation task :
 
 ```ruby 
-bundle exec thor datashift:generate:excel -m Spree::Product -a -r spree_product_template.xls 
+bundle exec thor datashift:generate:excel -m Spree::Product -r spree_product_template.xls 
 ```
 And with all Associations: 
 
@@ -35,8 +35,9 @@ CSV version also available through ``` datashift:generate:csv ```
 ###  Command Line Tasks
 
 Task provided to clear out the example Products and associated data, from bootstrap or spree_sample:load
-
-```ruby bundle exec thor list datashift:spree ```
+```ruby 
+bundle exec thor list datashift:spree 
+```
 
 ### datashift:spree:products
 
