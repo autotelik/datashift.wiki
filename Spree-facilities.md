@@ -1,6 +1,7 @@
 Spree facilities are now in their [own gem : datashift_spree](https://github.com/autotelik/datashift_spree/wiki). This makes it easier to test and leaves datashift as a pure, generic library.
 
-DataShift has specific tasks and loaders for fully handling Spree Products and Images. 
+The Spree Products and Images specific loaders aim to simplify mapping your suppliers data into Spree.
+All associations on Product are supported, and multiple associations can be specified in multiple columns or through a DSL, [[embedded syntax|spree embedded syntax]] (delimiters) within a single column. Values can be supplied on a per product basis, for optional values, such as Product Properties. 
 
 Add to bundle :
     
@@ -12,13 +13,21 @@ To bring in the tasks :
     require 'datashift_spree_helper'
     DataShift::SpreeHelper::load_commands
 ```
-It  aims to simplify mapping incoming or suppliers data to Spree Product by handling all associations on Product, and supports an [[embedded syntax|spree embedded syntax]] (delimiters) for creating multiple associations, and associations which can have optional values (on a per product basis) such as Product Properties. Multiple associations can be specified in a single column, using delimiters, or in multiple columns. The quickest way to appreciate all the possibilities is to browse the example Spreadsheets 
-
-## Example Spreadsheets
+## Creating loader data - Excel or CSV
     
 A large number of example Spreadsheets with headers and comments, can be found in the spec/fixtures directory -   including .xls and csv versions for simple Products or complex Products with multiple/nested Taxons, Variants, Properties etc 
 
-  Excel versions contain column headings with **Comments ** with full descriptions and instructions on supported syntax for each column. Exactly the same syntax is supported in CSV versions.
+Excel versions contain column headings with **Comments ** with full descriptions and instructions on supported syntax for each column. Exactly the same syntax is supported in CSV versions.
+
+To generate a new Product template simply use appropriate generation task :
+
+    ```ruby bundle exec thor datashift:generate:excel -m Spree::Product -a -r spree_product_template.xls ```
+
+And with all Associations: 
+
+    ```ruby bundle exec thor datashift:generate:excel -m Spree::Product -r spree_product_template.xls -a ```
+
+CSV version also available through ```datashift:generate:csv```
 
 ###  Command Line Tasks
 
