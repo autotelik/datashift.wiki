@@ -6,6 +6,8 @@
 
 * [[Export facilities]] - Generic Rails export of models and all associations from CSV or Excel
 
+* [[Import Paperclip facilities]] - Import Paperclip attachments, and attach to existing models.
+
 * [[Options and Configuration]] | [[Spree embedded syntax]]
 
 * [[Excel facilities]] 
