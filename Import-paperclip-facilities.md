@@ -33,7 +33,7 @@ Thor Tasks
     thor datashift:paperclip:attach 
 
 Options:
-
+```ruby
   -i, --input=INPUT                                      # The input path containing images 
   -g, [--glob=GLOB]                                      # The glob to use to find files e.g. '{*.jpg,*.gif,*.png}' 
   -r, [--recursive]                                      # Scan sub directories of input for images
@@ -48,4 +48,4 @@ Options:
   -d, [--dummy]                                          # Dummy run, do not actually save attachment
   -x, [--skip-when-assoc]                                # Do not process if :attach_to_klass already has an attachment
   -v, [--verbose]                                        # Verbose logging
-
+```
