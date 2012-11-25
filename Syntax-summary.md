@@ -1,9 +1,14 @@
 Syntax Summary
 
-Separate the Association name and value (database lookup) : ** ':'** 
+Find an Association - Separate association name and database lookup value : **':'** 
 
-    Project:long_boring  (Generates => find_by_project('long_boring') setting result on main record)
+    # Generates => find_by_project('long_boring') setting result on main record
+    Project:long_boring 
 
-Separate Associations in single Column: ** '|'** 
+Separate Multiple Associations in single Column: **'|'**
+   
+    # Given a Projects column - find, creates and assign 3 Projects to the main record
+    Project:long_boring|Project:just_boring|Project:exciting_well_paid  
 
-    Project:long_boring|Project:just_boring|Project:exciting_well_paid  (Setting 3 results on main record)
+
+
