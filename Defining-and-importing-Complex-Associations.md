@@ -1,5 +1,3 @@
-h2. Complex Associations
-
 [[Syntax Summary]]
 
 ## Associations
@@ -23,6 +21,7 @@ e.g Each row represents a User. Example from single 'Department' column, where U
     Department:Maths
 
 Gives
+
     ```ruby user.department = Department.find_by_name('Maths') ```
 
 ### Multiple Associations 
