@@ -50,6 +50,10 @@ Gives
 
      jumper.colours = [red, green, blue]
 
+A composite Variant can be created by supplying values for multiple OptionType such as Colour : Red and Size Medium  (n.b for CSV you'll need to escape the ',')
+
+    colour: red, green, blue, orange => Creates 4 Variants with single colour OptionType each
+
 
 ### Combine Multiple Associations
 
@@ -57,11 +61,14 @@ Some loaders or use cases support combing associations.
 
 A good example is the Variant's of a Spree Product, which can be created with multiple OptionTypes
 
-A composite Variant can be created by supplying values for multiple OptionType such as Colour : Red and Size Medium
+You can combine optiontypes into single Variants using ;
 
-Examples : 
+    colour:blue;size:small | colour:red;size:medium | colour:green;size:small => Creates 3 Variants with 2 OptionTypes each
 
-    mime_type:jpeg;print_type:black_white|mime_type:jpeg|mime_type:png, PDF;print_type:colour
+And very terse, share a single option value with multiple values of another OptionType
+
+    colour: red, green, blue, orange; size: small  => Creates 4 Variants, all with size small but individual colours
+
 
 
 
