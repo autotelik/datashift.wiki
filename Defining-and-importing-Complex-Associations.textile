@@ -2,34 +2,45 @@ h2. Complex Associations
 
 [[Syntax Summary]]
 
-*Summary :*
-Mutliple associtions in a single column, seperated by '|'  ... supported Syntax :
-@FindFieldName:value | FindFieldName:value | etc@
-
-p. Example : Column defined on User, lookup via User.find_by_title  or find_by_address => 
-@title:Jeff|address:32 Happy Lane|title:Colin@
-
 ## Associations
 
-Datashift can load a model and all it’s associated models from a single row, mapping between a file’s column and the model’s attributes is simply done via the column headings.   
-
-It can manage and create relationships between the main model and any associated tables.
+Datashift can load model data, and manage and create relationships with Associated models (tables) from a single file row. Mapping is made between a file’s column and the model’s attributes simply via the column headings.   
 
 It supports a variety of mechanisms for specifying the key field for the lookups required, and to specify multiple associations in a single column, or multiple columns.
 
-The syntax uses a set of delimiters to define association name, association lookup key, and associations value(s).
+The syntax uses a default set of delimiters to define association name, association lookup key, and associations value(s). The delimiters used can however, be set through configuration options. 
 
-The delimiters used can be set through configuration options. 
+### Associations 
 
-Support multiple associations being added to a base object to be specified in a single column.
+Create associations to a base object in a single column.
 
- Entry represents the association to find via supplied name, value to use in the lookup.
- Can contain multiple lookup name/value pairs, separated by multi_assoc_delim ( | )
+Each entry represents the association name, and the value to use to find the association instance.
 
-Default syntax :
+    AssocName:value
 
-Name1:value1, value2|Name2:value1, value2, value3|Name3:value1, value2
-E.G.
+e.g Each row represents a User. Example from single 'Department' column, where User belongs_to Department which has a name.
+
+    Department:Maths
+
+Gives
+    ```ruby user.department = Department.find_by_name('Maths') ```
+
+### Multiple Associations 
+
+For has_many associations. multiple items can be added to a base object, either via multiple columns or even  in a single column.
+
+Each entry represents the association name, and the value to use to find the association instance.
+For single column usage, multiple entries (name/value pairs) should be separated by the **multi_assoc_delim** default '|'
+
+    AssocName:value|AssocName:value2|AssocName:value3
+
+e.g Each row representsa User. Example from single 'Roles' column, where User has_many Roles and each Role has a name.
+
+    Name:tester|Name:manager|Name:auditor  
+
+Gives
+    user.roles = [ Role.find_by_name( 'tester'), Role.find_by_name('manager'), Role.find_by_name('auditor') ]
+
 Association Properties, has a column named Size, and another called Colour,
 and this combination could be used to lookup multiple associations to add to the main model Jumper
 
@@ -37,45 +48,20 @@ Size:small            # => generates find_by_size( 'small' )
 Size:large            # => generates find_by_size( 'large' )
 Colour:red,green,blue # => generates find_all_by_colour( ['red','green','blue'] )
 
-Size:large|Size:medium|Size:large
+
 => Find 3 different associations, perform lookup via column called Size
 => Jumper.properties << [ small, medium, large ]
 
 To illustrate we’ll use a main model called Project which can be linked to many Categories, in active record terms, Project has_many Categories.
 The Categories table has already been populated and the key column to find a category is called ‘reference’
 
-For has_many associations multiple relationships can be specified simply via a | separated list.
+Combine Multiple Associations - Some loaders or use cases support combing associations.
 
-### 1) Embedded column heading format :
-The association name separated from the key field to perform the find on.
-bc. <Association>:<lookup key>
-For our example the column headings, and sample rows would be
-bc..> Name  , Categories:reference
-> proj1 , category_001
-> proj2 , category_001|category_002|category_003
+A good example is the Variant's of a Spree Product, which can be created with multiple OptionTypes
 
-p. Things to note are '|' is used to separate lookup values so proj2 will be created with 3 Categories
-proj1 with  a single Category.
+A composite Variant can be created by supplying values for multiple OptionType such as Colour : Red and Size Medium
+     #  Examples : 
+      #     mime_type:jpeg;print_type:black_white|mime_type:jpeg|mime_type:png, PDF;print_type:colour
+      #
 
-The same data set can also be defined using multiple columns
 
-bc.. Name  , Categories:reference, Categories:reference, Categories:reference
-> proj1 , category_001
-> proj2 , category_001,          category_002,         category_003
-
-h2. Embedded row format :
-The column heading simply contains only the name of the association.
-
-Each row contains the association's lookup key field, and a '|' separated list of values to perform the find on.
-
-bc.. <lookup key>:<lookup value(s)>
-Categories
-reference:category_001|category_002
-reference:category_003
-
-p. This offers the opportunity to specify different lookup key fields if required, for example on a Product, may wish to lookup some by name, others by SKU ...
-
-bc.. Products
-sku:abc001
-name:efg
-sku:xyz099
