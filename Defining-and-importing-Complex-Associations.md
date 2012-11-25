@@ -21,8 +21,12 @@ e.g Each row represents a User. Example from single 'Department' column, where U
     Department:Maths
 
 Gives
+```ruby 
+user.department = Department.find_by_name('Maths') 
+```
 
-    ```ruby user.department = Department.find_by_name('Maths') ```
+    Size:small            # => generates find_by_size( 'small' )
+    Colour:red            # => generates find_by_colour( 'red' )
 
 ### Multiple Associations 
 
@@ -38,29 +42,26 @@ e.g Each row representsa User. Example from single 'Roles' column, where User ha
     Name:tester|Name:manager|Name:auditor  
 
 Gives
+```ruby 
     user.roles = [ Role.find_by_name( 'tester'), Role.find_by_name('manager'), Role.find_by_name('auditor') ]
+```
 
-Association Properties, has a column named Size, and another called Colour,
-and this combination could be used to lookup multiple associations to add to the main model Jumper
+    Colour:red,green,blue # => generates find_all_by_colour( ['red','green','blue'] )
 
-Size:small            # => generates find_by_size( 'small' )
-Size:large            # => generates find_by_size( 'large' )
-Colour:red,green,blue # => generates find_all_by_colour( ['red','green','blue'] )
+     jumper.colours = [red, green, blue]
 
 
-=> Find 3 different associations, perform lookup via column called Size
-=> Jumper.properties << [ small, medium, large ]
+### Combine Multiple Associations
 
-To illustrate we’ll use a main model called Project which can be linked to many Categories, in active record terms, Project has_many Categories.
-The Categories table has already been populated and the key column to find a category is called ‘reference’
-
-Combine Multiple Associations - Some loaders or use cases support combing associations.
+Some loaders or use cases support combing associations.
 
 A good example is the Variant's of a Spree Product, which can be created with multiple OptionTypes
 
 A composite Variant can be created by supplying values for multiple OptionType such as Colour : Red and Size Medium
-     #  Examples : 
-      #     mime_type:jpeg;print_type:black_white|mime_type:jpeg|mime_type:png, PDF;print_type:colour
-      #
+
+Examples : 
+
+    mime_type:jpeg;print_type:black_white|mime_type:jpeg|mime_type:png, PDF;print_type:colour
+
 
 
