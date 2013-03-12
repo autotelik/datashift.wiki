@@ -54,4 +54,12 @@ Options:
   -d, [--dummy]                                          # Dummy run, do not actually save attachment
   -x, [--skip-when-assoc]                                # Do not process if :attach_to_klass already has an attachment
   -v, [--verbose]                                        # Verbose logging
+
+Examples     
+    Owner has_many pdfs and mp3 files as Digitals .... 
+        :attachment_klass = Digital and :attach_to_klass = Owner
+
+    User has a single Image used as an avatar ... 
+        attachment_klass = Image and :attach_to_klass = User
+    
 ```
