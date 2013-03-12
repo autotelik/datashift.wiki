@@ -32,6 +32,8 @@ The attribute to assign new attachment to is given by :attach_to_field
         :attach_to_field => digitals  : Owner.digitals = attachment(Digital)
         :attach_to_field => avatar    : User.avatar = attachment(Image)
 
+For a real world use case se bulk loading Spree Digital assets : [[https://github.com/autotelik/datashift_spree/wiki/Spree::Digitals]]
+
 Thor Tasks
 
     thor datashift:paperclip:attach 
