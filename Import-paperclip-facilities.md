@@ -10,9 +10,13 @@ Each matching file is used to create an instance of the paperclip attachment, gi
     
 The class with the relationship, can be specified via :attach_to_klass
 
-      Examples     
-        Owner has_many pdfs and mp3 files as Digitals .... :attachment_klass = Digital and :attach_to_klass = Owner
-        User has a single Image used as an avatar ... attachment_klass = Image and :attach_to_klass = User
+Examples 
+    
+    Owner has_many pdfs and mp3 files as Digitals 
+        :attachment_klass = Digital and :attach_to_klass = Owner
+
+    User has a single Image used as an avatar
+         :attachment_klass = Image and :attach_to_klass = User
     
 The file name is used to lookup the instance of :attach_to_klass to assign the new attachment to, via :attach_to_find_by_field
 
