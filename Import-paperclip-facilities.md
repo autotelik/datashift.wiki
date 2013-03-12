@@ -6,6 +6,8 @@ Datashift provides facilities to create paperclip attachments from directories o
 
 This is specifically for the use case where the paperclip attachments are stored in a class - such as Image, Icon, Asset - and this class has a relationship, such as belongs_to, with another class, such as Product, User, Document.
  
+The instance of the owning Model (to attach TO), is found based on characteristics of the filename, so for example to attach to a parent with an attribute title of** "WarAndPeace"**, the filename should contain somewhere in it the string 'warandpeace' e.g ```001_warandpeace_digital_copy.pdf```
+
 Each matching file is used to create an instance of the paperclip attachment, given by :attachment_klass.
     
 The class with the relationship, can be specified via :attach_to_klass
