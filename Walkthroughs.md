@@ -57,7 +57,7 @@ Form the Suppliers spreadsheet we can extract a number of Properties for our Pro
 We upload this to our Spree development database :
 
 ```ruby
-bundle exec rake datashift:import:excel model=Spree::Property input=db/datashift/templates/property.xls
+bundle exec thor datashift:import:excel --model=Spree::Property --input=db/datashift/templates/property.xls
 ```
 
 Datashift writes to the active record logger, so we can check the development.log and see that 10 rwos were added, which we can confirm by visiting
