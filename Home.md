@@ -27,10 +27,12 @@ Datashift is an import/export tool for Rails projects, or any Ruby project that 
 It provides extensive support for importing and exporting to .xls and CSV files, not only a single ActiveRecord model, but all it's associated data as well.
 
 _**Example of Export API**_
-
+```ruby
+    require 'excel_exporter'
     gen = DataShift::ExcelExporter.new( 'some_file' )
 
     gen.export(MyARModel.all, :sheet_name => MyARModel.name)
+```
 
 Spreadsheets are ubiquitous, many companies provide product data in this format, they are familiar to non technical users and can be a better way to view and manage complex data sets than traditional seed files or YAML. 
 
