@@ -1,4 +1,4 @@
-All examples assume Datshift has been installed and rake/thor commands initialised, and we are in the root directory of
+All examples assume Datashift has been installed and rake/thor commands initialised, and we are in the root directory of
 a Rails project
 
 ## [[Spree Store from scratch]]
