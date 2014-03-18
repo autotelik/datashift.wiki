@@ -2,15 +2,13 @@
 
 Datashift has been developed using RSpec, and these provide good examples of how to use the library and tasks.
 
-It comes with a number of helpers to simpify testing it outside of any Rails or related projects such as Spree, with utilities to internally create a Rails application sandbox, and a complete Spree Sandbox.
+It comes with a number of helpers to simpify testing it outside of any Rails, with utilities to internally create a Rails application sandbox.
 
-Specs have their own Gemfile in which you can specify Rails, Spree and any other gem versions
+Specs have their own Gemfile in which you can specify Rails, and any other gem versions
 
 Ultimately the aim was to **enable standalone testing**, so you do not need to install datashift within a host application to test it.
 
-Different Rails or Spree versions can be tested easily by simply switching version in spec/Gemfile and running bundle update
-
-Datashift aims to be backwards compatible so the same gem has been tested and used with Spree 0.11.2, 0.7, 1.0.0, 1.1.0 and 1.1.1
+Different Rails versions can be tested easily by simply switching version in spec/Gemfile and running bundle update
 
 ## Prerequisites
 
