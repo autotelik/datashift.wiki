@@ -25,7 +25,7 @@ Then run :
 
 ```ruby
 cd spec
-jruby -S bundle install
+bundle install
 ```
 
 ###  Changing Versions 
@@ -33,7 +33,7 @@ jruby -S bundle install
 A sandbox will be generated in spec/sandbox if no such directory exists. 
 
 **N.B Manual Step**
-When changing versions you probably need to **delete this whole directory**  spec/sandbox. Next time you run spree specs it will be auto generated using latest Rails/Spree versions
+When changing versions you probably need to **delete this whole directory**  spec/sandbox. Next time you run spree specs it will be auto generated using latest Rails versions
 
 The database are created in sqlite3 and are stored in spec/fixtures. When switching versions, of say Spree,
  you will probably want to and to clear out old versions and retrigger the migrations 
