@@ -1,7 +1,5 @@
 ## Datashift Wiki
 
-* [[Spree facilities]] - Specific Product and Image loaders for Spree
-
 * [[Import facilities]] - Generic Rails import of models and all associations from CSV or Excel
 
 * [[Export facilities]] - Generic Rails export of models and all associations from CSV or Excel
@@ -19,6 +17,8 @@
 * [[Technical - API]] - Details on key concepts, classes and API
 
 * [[Walkthroughs]]
+
+N.B Spree facilities are now in their own project/gem : datashift_spree. 
 
 ## Summary
 
