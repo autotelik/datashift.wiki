@@ -2,11 +2,11 @@
 
 Datashift has been developed using RSpec, and these provide good examples of how to use the library and tasks.
 
-It comes with a number of helpers to simpify testing it outside of any Rails, with utilities to internally create a Rails application sandbox.
+It comes with a number of helpers to simpify testing  outside of an actual Rails project, including utilities to create a Rails application sandbox.
 
 Specs have their own Gemfile in which you can specify Rails, and any other gem versions
 
-Ultimately the aim was to **enable standalone testing**, so you do not need to install datashift within a host application to test it.
+Aim is to **enable standalone testing - no need to install datashift within a host application to test it.
 
 Different Rails versions can be tested easily by simply switching version in spec/Gemfile and running bundle update
 
@@ -59,5 +59,3 @@ A datashift **log **will be written within **spec/logs**, which hooks into the s
 
       /log/datashift.log
       spec/logs/datashift_spec.log
-
-
