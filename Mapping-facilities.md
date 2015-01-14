@@ -6,7 +6,7 @@ Thor tasks are provided to generate these templates in the form the datashift lo
 
 ```ruby
     thor help datashift:mapping:template
-'''
+```
 
 The basic idea is that a model and or spreadsheet can be specified, as either the source or destination of mappings.
 
