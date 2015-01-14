@@ -13,7 +13,7 @@ Example :
 
   User (klass) has_one project (operator) lookup by name  (find_by_operator) == 'My Best Project' (find_by_value)
 
-  The loader essentially calls : ```ruby User.project.where( :name => 'My Best Project') ```
+  The loader essentially calls : ```User.project.where( :name => 'My Best Project') ```
 
     
 ### Associations 
@@ -28,20 +28,18 @@ Otherwise, each row can specify the field value to use to find the association i
 
 Example:
 Each row represents a User. Example from single 'Department' column, where User belongs_to Department which has a name.
-
+```
   User|.....|Department:name
   abc|......|English
   xyz|......|Maths
-
-
+```
 Gives
 
 ```ruby 
-user.department = Department.find_by_name('Maths') 
+    user.department = Department.where( :name => 'Maths') 
 ```
-
-    Size:small            # => generates find_by_size( 'small' )
-    Colour:red            # => generates find_by_colour( 'red' )
+    Size:small            ```generates => .where( :size => 'small' )
+    Colour:red            ```generates =< .where( :colour => 'red' )
 
 ### Multiple Associations 
 
