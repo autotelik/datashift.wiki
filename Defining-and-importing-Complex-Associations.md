@@ -2,25 +2,40 @@
 
 ## Associations
 
-Datashift can load model data, and manage and create relationships with Associated models (tables) from a single file row. Mapping is made between a file’s column and the model’s attributes simply via the column headings.   
+Datashift can load model data, and manage and create relationships with Associated models (tables) from a single file row. The column heading can contain the association name, plus options for finding that association 
 
 It supports a variety of mechanisms for specifying the key field for the lookups required, and to specify multiple associations in a single column, or multiple columns.
 
-The syntax uses a default set of delimiters to define association name, association lookup key, and associations value(s). The delimiters used can however, be set through configuration options. 
+The syntax uses a default set of delimiters, defined in Delimiters (delimiters.rb)  to define association name, association lookup key, and associations value(s). The delimiters used can however, be set through configuration options. 
 
+Example :
+  Loading Users. Column Heading : **Project:name:My Best Project**
+
+  User (klass) has_one project (operator) lookup by name  (find_by_operator) == 'My Best Project' (find_by_value)
+
+  The loader essentially calls : ```ruby User.project.where( :name => 'My Best Project') ```
+
+    
 ### Associations 
 
 Create associations to a base object in a single column.
 
-Each entry represents the association name, and the value to use to find the association instance.
+Each entry represents the association name, the field on the association to use in the search, and optional default field value to find the association instance.
 
     AssocName:value
 
-e.g Each row represents a User. Example from single 'Department' column, where User belongs_to Department which has a name.
+Otherwise, each row can specify the field value to use to find the association instance.
 
-    Department:Maths
+Example:
+Each row represents a User. Example from single 'Department' column, where User belongs_to Department which has a name.
+
+  User|.....|Department:name
+  abc|......|English
+  xyz|......|Maths
+
 
 Gives
+
 ```ruby 
 user.department = Department.find_by_name('Maths') 
 ```
