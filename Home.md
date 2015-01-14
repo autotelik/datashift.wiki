@@ -4,6 +4,8 @@
 
 * [[Export facilities]] - Generic Rails export of models and all associations from CSV or Excel
 
+* [[Mapping facilities]] - Create mapping templates from models or files, and use automatic field mapping
+
 * [[Import Paperclip facilities]] - Import Paperclip attachments, and attach to existing models.
 
 * [[Options and Configuration]] | [[Spree embedded syntax]]
