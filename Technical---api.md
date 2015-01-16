@@ -1,5 +1,9 @@
+### Mapping
+
 A core feature of DataShift is the MethodDictionary and MethodMapper, which provides features for collecting
 reflection information from ActiveRecord models including all different associations, including join tables with many-to-many relationships).
+
+This is the core of mapping between inbound fields, as defined in the CSV or Excel headers, to the actual Model's attributes or associations
 
 A full picture of all possible operations on a class can be created very easily, for example on a  Blog model :
 
