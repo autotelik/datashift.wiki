@@ -8,7 +8,7 @@
 
 * [[Import Paperclip facilities]] - Import Paperclip attachments, and attach to existing models.
 
-* [[Options and Configuration]] | [[Spree embedded syntax]]
+* [[Options and Configuration]]
 
 * [[Excel facilities]] 
 
