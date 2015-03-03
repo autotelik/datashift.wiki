@@ -20,6 +20,8 @@
 
 * [[Walkthroughs]]
 
+*[[Roadmap]]
+
 N.B Spree facilities are now in their own project/gem : datashift_spree. 
 
 ## Summary
