@@ -1,5 +1,14 @@
 ### Mapping
 
+Build a thorough and usable picture of the operators which can be
+used to import/export data to objects of supplied type 
+
+ModelMethods::ManagerDictionary :catalog_class
+
+Binder : map_inbound_headers(load_object_class, headers, options )
+
+### OUT OF DATE WITH NEW BRANCH
+
 A core feature of DataShift is the MethodDictionary and MethodMapper, which provides features for collecting
 reflection information from ActiveRecord models including all different associations, including join tables with many-to-many relationships).
 
