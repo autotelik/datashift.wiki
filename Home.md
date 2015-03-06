@@ -1,4 +1,4 @@
-![New refactoring effort - WIP](https://www.dropbox.com/sc/00unf0ys6arnvxw/AAB8qVrSXjDyIJGLDlZiWhd3a)## Datashift Wiki
+![New refactoring effort - WIP](![](https://www.dropbox.com/sc/4d3yr8azkjitmwo/AACJcBM3BCvWxO19OyOmYZqsa)https://www.dropbox.com/sc/00unf0ys6arnvxw/AAB8qVrSXjDyIJGLDlZiWhd3a)## Datashift Wiki
 
 * [[Import facilities]] - Generic Rails import of models and all associations from CSV or Excel
 
