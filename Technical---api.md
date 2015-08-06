@@ -3,8 +3,14 @@
 Build a thorough and usable picture of the operators which can be
 used to import/export data to objects of supplied type 
 
-ModelMethods::ManagerDictionary :catalog_class
+collection = ModelMethods::Manager.catalog_class(MyModel)
 
+The collection returned, is of type ModelMethods::Collection
+
+The collection will contain a list of all the possible ModelMethods for the class MyModel
+
+You can
+operators_for_type = collection.for_type(op_type)
 Binder : map_inbound_headers(load_object_class, headers, options )
 
 ### OUT OF DATE WITH NEW BRANCH
