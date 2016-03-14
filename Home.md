@@ -2,6 +2,8 @@
 
 ## Datashift Wiki
 
+* [[Options and Configuration]]
+
 * [[Import facilities]] - Generic Rails import of models and all associations from CSV or Excel
 
 * [[Export facilities]] - Generic Rails export of models and all associations from CSV or Excel
@@ -10,7 +12,7 @@
 
 * [[Import Paperclip facilities]] - Import Paperclip attachments, and attach to existing models.
 
-* [[Options and Configuration]]
+
 
 * [[Excel facilities]] 
 
