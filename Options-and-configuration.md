@@ -1,8 +1,15 @@
 # Configuration
 
+Inspiration : https://robots.thoughtbot.com/mygem-configure-block | http://brandonhilkert.com/blog/ruby-gem-configuration-patterns/
+
+See lib/datashift/configuration.rb
 ## Loaders
 
 ### Configuring the Loader
+
+When running perform load, default is to ignore any columns that cannot be mapped  (via headers)
+
+To raise an error set strict => true
 
 You can set default values or automate over-riding specific fields via YAML config
 
@@ -24,6 +31,4 @@ Spree::Product:
 
 ```
 
-When running perform load, default is to ignore column's that cannot be mapped 
 
-To raise an error set strict => true
