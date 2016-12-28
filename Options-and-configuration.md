@@ -13,7 +13,7 @@ To raise an error set strict => true
 
 You can set default values or automate over-riding specific fields via YAML config
 
-Generally loader tasks will take a --config parameter, with associated YAML file
+Generally loader tasks will take a `--config` parameter, with associated YAML file
 
 The YAML Format to use is as follows
 
