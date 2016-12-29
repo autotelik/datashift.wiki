@@ -4,7 +4,7 @@ Inspiration : https://robots.thoughtbot.com/mygem-configure-block | http://brand
 
 You can now configure datashift options with a typical initialisation block, for example
 
-``ruby
+```ruby
 DataShift::Configuration.call do |c|
   c.verbose = false
   c.remove_columns = [:milestones, :versions]
