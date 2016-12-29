@@ -44,9 +44,11 @@ For example
 
 N.B The operator/column name (2nd parameter) must match the inbound HEADER
 
-For example given a header SKU, for a class with real operator sku=, even though we know assignment will eventually use sku= this will not work : `factory.set_prefix_on(Spree::Product, 'sku', 'SPEC_')`
+For example given a header SKU, for a class with real operator sku=, even though we know assignment will eventually use sku= this will not work : 
+
+    `factory.set_prefix_on(Spree::Product, 'sku', 'SPEC_')`
 
 But this will set the right prefix : 
 
-  `factory.set_prefix_on(Spree::Product, 'SKU', 'SPEC_')`
+   `factory.set_prefix_on(Spree::Product, 'SKU', 'SPEC_')`
 
