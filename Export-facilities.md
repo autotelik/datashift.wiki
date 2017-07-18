@@ -1,4 +1,7 @@
-Datashift supports two styles of csv or excel creation, _generate_, for creating empty templates, or _export_, which unsurprisingly does a full data export.
+Datashift supports two styles of csv or excel creation: 
+
+* _generate_ for creating empty templates that represent the columns of your model and associations
+* _export_, unsurprisingly this one does a full data export.
 
 ### Generate
 Creates a simple Template, containing simply the models description i.e a set of column headings.
