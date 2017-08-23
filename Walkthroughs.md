@@ -16,13 +16,12 @@ bundle exec thor help datashift:generate:excel
 bundle exec thor datashift:generate:excel --model Spree::Product --result  db/datashift/templates/product.xls --assoc
 ```
 
-For older versions of Spree, before 1.0.0, remove namespacing so --model Product
-
-We'll also generate a sample of just the Product fields so we can get a feel for the minimum information required to get a Product into Spree
+We can also generate a sample of just the Product fields, to get a feel for the minimum information required to get a Product into Spree
 
 ```ruby 
 bundle exec thor datashift:generate:excel --model Spree::Product --result  db/datashift/templates/product_raw.xls
 ```
+
 The first association we'll deal with are Properties, looking at the full template we can see 2 related fields, product_properties and properties. We can generate a template for both, so we can have a look at what fields Spree expects.
 
 ```
