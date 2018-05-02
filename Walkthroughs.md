@@ -1,5 +1,78 @@
 All examples assume Datashift has been installed and rake/thor commands initialised, and we are in the root directory of a Rails project
 
+Writing to Excel
+
+Code snippet to demonstrate quickly formatting and writing an Excel spreadsheet direct from Rails
+
+
+Add to bundle
+
+gem 'datashift'
+
+
+Ruby makes it easy to reopen an existing class and add some formatting methods, here we want to dump out some associated data in a nice way, just the paths.
+
+We will configure datashift to use these methods for writing to certain columns
+
+# Some reporting methods to make data readable
+```ruby
+Product.class_eval do
+
+ def bundle_name
+     bundle.try(:name)
+ end
+
+ def taxons
+     taxons.collect(&:title).compact.join("\n")
+ end
+
+ def product_parameters
+     product_parameters_databases.collect(&:status).compact.join("\n")
+ end
+
+end
+```
+
+Now we define a small configuration block, keyed on class we are exporting,  the nodes defines the Rails attributes or methods to call to populate the column.
+
+You can use presentation field to set a custom header, different to the field/method name.
+
+```yaml
+yaml= <<EOS
+data_flow_schema:
+ Product:
+   nodes:
+     - id:
+     - status:
+        presentation: "Product Status"
+    - bundle_name:
+        presentation: "Bundle"
+     - available:
+        presentation: "Available Y/N"
+     - volume:
+     - taxons:
+     - product_parameters
+     - name:
+     - description: 
+     - sku
+EOS
+```
+
+Now in code, perhaps ina  thor task, we can configure the exporter, and run the export to a file
+
+```ruby
+
+products = Products.not_available
+
+data_flow_schema = DataShift::DataFlowSchema.new.tap { |dfs| dfs.prepare_from_string(yaml) }
+ 
+DataShift::ExcelExporter.new.tap do |d|
+  d.data_flow_schema = data_flow_schema
+  d.export(File.join('tmp', 'products_for_removal.xls'), products)
+  puts "Report of Products found written to #{File.join('tmp', 'products_for_removal.xls')}"
+end
+```
+
 ## Example - Spree Import from Suppliers data sheets
 
 We will now walk through a real example where we import a suppliers product list into Spree.
