@@ -1,20 +1,22 @@
 All examples assume Datashift has been installed and rake/thor commands initialised, and we are in the root directory of a Rails project
 
-Writing to Excel
+### Writing to Excel
 
-Code snippet to demonstrate quickly formatting and writing an Excel spreadsheet direct from Rails
+Code snippet to demonstrate quickly formatting and writing an Excel spreadsheet directly from within Ruby code, perhaps in a thor task.
 
 
 Add to bundle
 
+```
 gem 'datashift'
+```
 
+Ruby makes it easy to reopen an existing class and add some formatting methods, here we want to dump out some associated data in a nice way.
 
-Ruby makes it easy to reopen an existing class and add some formatting methods, here we want to dump out some associated data in a nice way, just the paths.
+Later we will configure datashift to use these methods for writing to certain columns
 
-We will configure datashift to use these methods for writing to certain columns
+So first locally extend the main Product class, with some reporting methods to make data readable.
 
-# Some reporting methods to make data readable
 ```ruby
 Product.class_eval do
 
@@ -58,7 +60,7 @@ data_flow_schema:
 EOS
 ```
 
-Now in code, perhaps ina  thor task, we can configure the exporter, and run the export to a file
+we can configure the exporter, and run the export to a file
 
 ```ruby
 
